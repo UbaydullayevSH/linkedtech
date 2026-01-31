@@ -1,0 +1,86 @@
+{
+  "header": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "blog": "Blog",
+    "shop": "Do‘kon",
+    "contact": "Aloqa",
+    "products":"Mahsulotlar"
+  },
+
+  "hero": {
+    "brands": "Sevimli brendlar",
+    "place": "Qiziqarli joy",
+    "subtitle": "Lorem Ipsum matnining standart namunasi.",
+    "shop": "Hoziroq xarid qilish",
+    "title":"butun oila uchun xarid qilish."
+  },
+
+  "always": {
+    "style": "Har doim zamonaviy!",
+    "title": "Har doim zamonaviy!",
+    "text": "Lorem Ipsum matnining standart qismi."
+  },
+
+  "special": {
+    "title": "Bugun 20% gacha chegirma!",
+    "text": "4K HDR KOMPAKT DRON",
+    "subtitle": "Xarid qilish",
+    "title_2": "Bugun 30% gacha chegirma!",
+    "text_2": "4K HDR KOMPAKT KAMERA",
+    "subtitle_2": "Xarid qilish"
+  },
+
+  "about": {
+    "title": "Mahsulotlar haqida",
+    "text": "Lorem Ipsumning ko‘plab turli xil matn variantlari mavjud, lekin ularning aksariyati ba'zi bir shaklda o‘zgartirilgan, hazil qo‘shilgan yoki tasodifiy so‘zlar bilan o‘zgartirilgan bo‘lib, ular hatto ozgina ishonchli ko‘rinmaydi. Agar siz Lorem Ipsum matnidan bir parcha ishlatmoqchi bo'lsangiz, matn o'rtasida hech qanday xijolatli narsa yashirin emasligiga ishonch hosil qilishingiz kerak.",
+    "var_item": "Lorem Ipsum matnining variantlari",
+    "var_item_2": "Turli xil variantlar",
+    "var_item_3": "Standart matn",
+    "var_item_4": "Ishonchli matn",
+    "var_item_5": "Sinovdan o‘tgan"
+  },
+
+  "popular": {
+    "suptitle": "Yangi mahsulotlar",
+    "title": "Ommabop mahsulotlar",
+    "list_active": "Yangi kelganlar",
+    "list": "Eng ko‘p sotilganlar",
+    "title_2": "Radio",
+    "title_3": "Karnay",
+    "title_4": "Kolonka",
+    "title_5": "Quloqchin",
+    "title_6": "MacBook"
+  },
+
+  "store": {
+    "shop": "YANGI DO‘KON",
+    "facts": "Katta mahsulotlar ombori",
+    "subtitle": "Lorem Ipsum namuna matni."
+  },
+
+  "contact": {
+    "title": "Foydalanuvchi aloqasi",
+    "heading": "Biz bilan bog‘laning",
+    "text": "Lorem Ipsum namunaviy matni.",
+    "subscribe": "Obuna bo‘lish"
+  },
+
+  "footer": {
+    "text": "STORE — 1978 yildan beri faoliyat yuritayotgan global do‘kon.",
+    "info": "Ma’lumot",
+    "collection": "Yangi kolleksiya",
+    "store": "Do‘kon haqida",
+    "contact": "Aloqa",
+    "news": "Yangiliklar",
+    "sitemap": "Sayt xaritasi",
+    "orders": "Buyurtmalar tarixi",
+    "menu": "Menyu",
+    "link": "Instagram profili",
+    "terms": "Shartlar",
+    "theme": "Mavzuni sotib olish",
+    "links": "Foydali havolalar",
+    "profile": "Instagram",
+    "fashion": "Global moda do‘koni"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "blog": "Blog",
+    "shop": "Shop",
+    "contact": "Contact Us",
+    "products":"Products"
+  },
+
+  "hero": {
+    "brands": "Favorite brands",
+    "place": "An exciting place",
+    "subtitle": "The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested.",
+    "shop": "Shop Now",
+    "title":"for the whole family to shop."
+  },
+
+  "always": {
+    "style": "Always in style!",
+    "title": "Always in style!",
+    "text": "The standard chunk of Lorem Ipsum below for those interested. The standard chunk of for those interested."
+  },
+
+  "special": {
+    "title": "Get up to 20% off Today Only!",
+    "text": "THE 4K HDR COMPACT DRONE",
+    "subtitle": "Shop Now",
+    "title_2": "Get up to 30% off Today Only!",
+    "text_2": "THE 4K HDR COMPACT CAMERA",
+    "subtitle_2": "Shop Now"
+  },
+
+  "about": {
+    "title": "About For Products",
+    "text": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "var_item": "There are many variations of passages of Lorem Ipsum",
+    "var_item_2": "There are many variations of passages of Lorem Ipsum.",
+    "var_item_3": "There are many variations of passages of Lorem Ipsum",
+    "var_item_4": "There are many variations of passages.",
+    "var_item_5": "There are many variations of passages."
+  },
+
+  "popular": {
+    "suptitle": "New Products",
+    "title": "Popular Products",
+    "list_active": "Recent Arrival",
+    "list": "Best Sellers",
+    "title_2": "Radio",
+    "title_3": "Speaker",
+    "title_4": "Column",
+    "title_5": "Headphone",
+    "title_6": "MacBook"
+  },
+
+  "store": {
+    "shop": "NEW SHOP",
+    "facts": "An enormous storehouse of facts",
+    "subtitle": "The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested."
+  },
+
+  "contact": {
+    "title": "User Contact",
+    "heading": "Contact Us for those interested",
+    "text": "The standard chunk of Lorem Ipsum used since <br> the 1500s is reproduced below for those interested.",
+    "subscribe": "Subscribe"
+  },
+
+  "footer": {
+    "text": "STORE - worldwide fashion store since 1978. We sell over 1000+ branded products on our website.",
+    "info": "Information",
+    "collection": "New Collection",
+    "store": "About Store",
+    "contact": "Contact Us",
+    "news": "Latest News",
+    "sitemap": "Our Sitemap",
+    "orders": "Orders History",
+    "menu": "Footer Menu",
+    "link": "Instagram profile",
+    "terms": "Terms & Conditions",
+    "theme": "Purchase Theme",
+    "links": "Useful Links",
+    "profile": "Instagram profile",
+    "fashion": "STORE - worldwide fashion store since 1978."
+  }
+}

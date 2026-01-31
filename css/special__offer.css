@@ -1,0 +1,111 @@
+.special__offer-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    column-gap: 30px;
+
+}
+
+.special__offer__container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: stretch;
+}
+
+.special__offer-cards {
+    background: linear-gradient(257.26deg, #008BF0 -13.2%, #D943C9 130.95%);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.special__offer-title {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 169%;
+    text-transform: uppercase;
+    color: #F4F9FC;
+    opacity: 0.6;
+    padding-top: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.special__offer-text {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 31px;
+    line-height: 130%;
+    color: #F4F9FC;
+    padding: 35px;
+    text-align: center;
+
+
+}
+
+.special__offer-subtitle {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 193%;
+    text-transform: uppercase;
+    color: #F4F9FC;
+    padding: 35px;
+    text-align: center;
+}
+
+.special__offer-right {
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+@media (max-width: 1000px) {
+  .special__offer__container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .special__offer-cards {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .special__offer-title {
+    font-size: 14px;
+    padding-top: 30px;
+    justify-content: center;
+  }
+
+  .special__offer-text {
+    font-size: 24px;
+    padding: 20px 15px 10px;
+  }
+
+  .special__offer-subtitle {
+    font-size: 13px;
+    padding: 10px 15px 20px;
+  }
+
+  .special__offer-right {
+    width: 100%;
+    padding: 20px;
+    justify-content: center;
+  }
+
+  .special__offer-image {
+    max-width: 100%;
+    height: auto;
+  }
+}

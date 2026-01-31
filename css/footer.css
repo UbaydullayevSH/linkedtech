@@ -1,0 +1,108 @@
+.footer {
+    background: #030D15;
+}
+
+.footer__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 75px;
+    padding-bottom: 56px;
+}
+
+.footer__site {
+    width: 261px;
+}
+
+.footer__logo-link {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.footer__site-text {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 23px;
+    color: #FFFFFF;
+    opacity: 0.6;
+    margin-top: 22px;
+}
+
+
+.footer-list {
+    width: 165px;
+}
+
+.footer__heading {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 26px;
+    color: #FFFFFF;
+    margin-bottom: 11px;
+}
+
+.footer__item-link {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 23px;
+    margin-top: 15px;
+    color: #FFFFFF;
+    opacity: 0.6;
+}
+
+.footer__about {
+    width: 261px;
+}
+
+.footer-about__heading {
+    margin-bottom: 23px;
+}
+
+.footer-about__cite {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 23px;
+    color: #FFFFFF;
+    margin-top: 14px;
+    margin-bottom: 16px;
+}
+
+.fsocials__link {
+    margin-right: 25px;
+}
+
+.footer-about__text {
+    color: white;
+}
+
+.fa-brands {
+    color: white;
+}
+
+.fa-solid{
+    color: white;
+}
+
+.footer__lang {
+margin-top: 15px;
+}
+
+/* MEDIA  */
+@media(max-width:1000px) {
+    .footer__container {
+        flex-wrap: wrap;
+        column-gap: 20px;
+      
+    }
+.footer__socials{
+    margin-bottom: 15px;
+}
+}

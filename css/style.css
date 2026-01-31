@@ -1,0 +1,84 @@
+@import 'about.css';
+@import 'header.css';
+@import 'recents.css';
+@import 'always.css';
+@import 'popular.css';
+@import 'footer.css';
+@import 'special__offer.css';
+@import 'hero.css';
+@import 'normalize.css';
+@import 'contact.css';
+@import 'store.css';
+
+*{
+    font-family: "Hind Siliguri";
+}
+.p-info__new {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 169%;
+    text-align: center;
+    color: #030D15;
+    opacity: 1 !important;
+}
+
+.p-info__old {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 193%;
+    text-align: center;
+    text-decoration-line: line-through;
+    color: #030D15;
+    opacity: 0.5;
+}
+
+.p-info span {
+    color: #030d15;
+    opacity: 0.5;
+}
+
+
+
+/* .p-info__raiting {} */
+
+.p-info__star {
+    font-size: 12px;
+    color: #c72535;
+}
+
+.p-info__star-unactive {
+    color: #F4F9FC;
+}
+
+.gen__suptitle {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 23px;
+    text-align: center;
+    letter-spacing: 0.145em;
+    text-transform: uppercase;
+    color: #C72535;
+    opacity: 0.6;
+}
+
+.gen__title {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 71px;
+    text-align: center;
+    color: #030D15;
+}
+
+.gen__text{
+    color: gray;
+    text-align: center;
+
+}

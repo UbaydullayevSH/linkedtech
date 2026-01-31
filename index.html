@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedTech</title>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+        integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- FONTS GOOGLE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- STYLE CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- LOGO LINK  -->
+    <link rel="shortcut icon" href="./images/svg/linked__tech.svg" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+
+                <!-- LOGO -->
+                <img src="./images/svg/linkedtech.png" alt="linkedtech">
+                <!-- BURGER -->
+                <div class="burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- MENU -->
+                <ul class="header__menu">
+                    <li class="header__list">
+                        <a href="#" class="header__link">
+                            <i class="fa-solid fa-house"></i>
+                            <span data-i18n="header.home">Home</span>
+                        </a>
+                    </li>
+                    <li class="header__list">
+                        <a href="#about" class="header__link">
+                            <i class="fa-solid fa-user-group"></i>
+                            <span data-i18n="header.about">About</span>
+                        </a>
+                    </li>
+                    <li class="header__list">
+                        <a href="#products" class="header__link">
+                            <i class="fa-solid fa-box"></i>
+                            <span data-i18n="header.products">Products</span>
+                        </a>
+                    </li>
+                    <li class="header__list">
+                        <a href="#blog" class="header__link">
+                            <i class="fa-solid fa-blog"></i>
+                            <span data-i18n="header.blog">Blog</span>
+                        </a>
+                    </li>
+                    <li class="header__list">
+                        <a href="#shop" class="header__link">
+                            <i class="fa-solid fa-shop"></i>
+                            <span data-i18n="header.shop">Shop</span>
+                        </a>
+                    </li>
+                    <li class="header__list">
+                        <a href="#contact" class="header__link">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span data-i18n="header.contact">Contact Us</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO  -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__wrapper">
+                <!-- LEFT  -->
+                <div class="hero__left">
+                    <p data-i18n="hero.brands" class="hero__suptitle">Favorite brands</p>
+                    <p class="hero__title">
+                        <span data-i18n="hero.place" class="hero__span">
+                            An exciting place
+                        </span>
+                        <span data-i18n="hero.title">
+                            for the whole family to shop.
+                        </span>
+                    </p>
+
+                    <p data-i18n="hero.subtitle" class="hero__subtitle">The standard chunk of Lorem Ipsum used since the
+                        1500s is reproduced below
+                        for those interested.</p>
+                    <div class="hero__info">
+                        <a href="#" data-i18n="hero.shop" class="hero__btn">Shop Now</a>
+                        <p class="hero__new-price">$ 249.99</p>
+                        <p class="hero__old-price">$ 299.99</p>
+                    </div>
+                </div>
+                <!-- RIGHT  -->
+                <div class="hero__right">
+                    <img src="./images/png/hero-kolonka.png" alt="radio" class="hero__img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  RECENTS  -->
+    <section class="recents">
+        <div class="container">
+            <div class="recents__wrapper">
+                <!-- IMAGES MAIN -->
+                <div class="recents__images">
+                    <img src="./images/png/sunshine.png" alt="sunshine" class="resents__img">
+                    <img src="./images/png/pure.png" alt="pure" class="resents__img">
+                    <img src="./images/png/automovie.png" alt="automovie" class="resents__img">
+                    <img src="./images/png/crafted.png" alt="crafted" class="resents__img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALWAYS -->
+    <section id="blog" class="always">
+        <div class="container">
+            <div class="always__wrapper">
+                <!-- CARD  -->
+                <div class="always__card">
+                    <!-- LEFT  -->
+                    <div class="always__left">
+                        <img src="./images/png/radio-3.png" alt="radio" class="always__img">
+
+                    </div>
+                    <!-- RIGHT  -->
+                    <div class="always__right">
+                        <h2 data-i18n="always.style" class="always__title">Always in style!</h2>
+                        <p data-i18n="always.text" class="always__text">The standard chunk of Lorem Ipsum below for
+                            those interested. The
+                            standard chunk of for those interested.</p>
+                        <!-- PRODUCT INFO (PRICE RAITING) -->
+                        <div class="p-info">
+                            <!-- PRICES  -->
+                            <span class="p-info__new">$ 249.99</span>
+                            <span>/</span>
+                            <span class="p-info__old">$ 299.99</span>
+                            <!-- RAITING  -->
+                            <div class="p-info__raiting">
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star-unactive"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD  -->
+                <div class="always__card">
+                    <!-- LEFT  -->
+                    <div class="always__left">
+                        <img src="./images/png/head-phone.png" alt="radio" class="always__img">
+
+                    </div>
+                    <!-- RIGHT  -->
+                    <div class="always__right">
+                        <h2 data-i18n="always.title" class="always__title">Always in style!</h2>
+                        <p data-i18n="always.text" class="always__text">The standard chunk of Lorem Ipsum below for
+                            those interested. The
+                            standard chunk of for those interested.</p>
+                        <!-- PRODUCT INFO (PRICE RAITING) -->
+                        <div class="p-info">
+                            <!-- PRICES  -->
+                            <span class="p-info__new">$ 249.99</span>
+                            <span>/</span>
+                            <span class="p-info__old">$ 299.99</span>
+                            <!-- RAITING  -->
+                            <div class="p-info__raiting">
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star"></i>
+                                <i class="fa-solid fa-star p-info__star-unactive"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIAL OFFER  -->
+    <section class="special__offer">
+        <div class="special__offer__container">
+
+            <!-- CARDS  -->
+            <div class="special__offer-cards">
+                <!-- LEFT  -->
+                <div class="left">
+                    <h2 data-i18n="special.title" class="special__offer-title">Get up to 20% off Today Only!</h2>
+                    <p data-i18n="special.text" class="special__offer-text">THE 4K HDR <br>
+                        COMPACT DRONE</p>
+                    <p data-i18n="special.subtitle" class="special__offer-subtitle">Show Now</p>
+                </div>
+                <!-- RIGHT  -->
+                <div class="special__offer-right">
+                    <img src="./images/png/dron.png" alt="dron" class="special__offer-image">
+                </div>
+            </div>
+            <!-- CARDS  -->
+            <div class="special__offer-cards">
+                <!-- LEFT  -->
+                <div class="left">
+                    <h2 data-i18n="special.title_2" class="special__offer-title">Get up to 30% off Today Only!</h2>
+                    <p data-i18n="special.text_2" class="special__offer-text">THE 4K HDR <br> COMPACT Camera</p>
+                    <p data-i18n="special.subtitle_2" class="special__offer-subtitle">Show Now</p>
+                </div>
+                <!-- RIGHT  -->
+                <div class="special__offer-right">
+                    <img src="./images/png/camera.png" alt="camera" class="special__offer-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  ABOUT  -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 data-i18n="about.title" class="title">About For Products</h2>
+            <div class="about__wrapper">
+                <!--ABOUT LEFT  -->
+                <div class="about__left">
+                    <img src="./images/png/About__girl.png" alt="girl-about" class="about__image">
+                </div>
+                <!-- ABOUT INFO  -->
+                <div class="about__info">
+
+                    <p data-i18n="about.text" class="about__text">There are many variations of passages of Lorem Ipsum
+                        available, but the
+                        majority have suffered alteration in some form, by injected humour, or randomised words which
+                        don't look even slightly have suffered believable. <br> <br>
+
+                        If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything
+                        embarrassing hidden in the middle of text.</p>
+
+                    <ul class="about__varriations about__var">
+                        <li class="about__var-item">
+                            <img src="./images/svg/tick.svg" alt="about__check" class="about__check">
+                            <p data-i18n="about.var_item" class="var-item__text">There are many variations of passages
+                                of Lorem Ipsum</p>
+                        </li>
+                    </ul>
+                    <ul class="about__varriations about__var">
+                        <li class="about__var-item">
+                            <img src="./images/svg/tick.svg" alt="about__check" class="about__check">
+                            <p data-i18n="about.var_item_2" class="var-item__text">There are many variations of passages
+                                of Lorem <br> Embarrassing
+                                middle
+                                of text.</p>
+                        </li>
+                    </ul>
+                    <ul class="about__varriations about__var">
+                        <li class="about__var-item">
+                            <img src="./images/svg/tick.svg" alt="about__check" class="about__check">
+                            <p data-i18n="about.var_item_3" class="var-item__text">There are many variations of passages
+                                of Lorem Ipsum</p>
+                        </li>
+                    </ul>
+                    <ul class="about__varriations about__var">
+                        <li class="about__var-item">
+                            <img src="./images/svg/tick.svg" alt="about__check" class="about__check">
+                            <p data-i18n="about.var_item_4" class="var-item__text">There are many variations of
+                                passages.</p>
+                        </li>
+                    </ul>
+                    <ul class="about__varriations about__var">
+                        <li class="about__var-item">
+                            <img src="./images/svg/tick.svg" alt="about__check" class="about__check">
+                            <p data-i18n="about.var_item_5" class="var-item__text">There are many variations of
+                                passages.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPULAR -->
+    <section id="products" class="popular">
+        <div class="container">
+            <!-- TOP -->
+            <p data-i18n="popular.suptitle" class="gen__suptitle">New Products</p>
+            <h2 data-i18n="popular.title" class="gen__title">Popular Products</h2>
+            <ul class="popular__menu">
+                <li data-i18n="popular.list_active" class="popular__list popular__list-active">Recent Arrival</li>
+                <li data-i18n="popular.list" class="popular__list">best sellers</li>
+                <li data-i18n="popular.list" class="popular__list">specual offers</li>
+                <li data-i18n="popular.list" class="popular__list">featured in</li>
+            </ul>
+            <!-- PRODUCTS  -->
+            <div class="popular__wrapper">
+                <!-- POPULAR CARD  -->
+                <div class="popular__card pop-card">
+                    <!-- POPULAR CARD TOP  -->
+                    <div class="pop-card__top">
+                        <p data-i18n="popular.suptitle" class="pop-card__suptitle">Get up to 10% off Today Only!</p>
+                        <div class="pop-card__img-box">
+                            <img src="./images/png/mouse.png" alt="mouse" class="pop-card__img">
+                        </div>
+                    </div>
+                    <!-- POPULAR CARD BOTTOM  -->
+                    <div class="pop-card__bottom">
+                        <!-- pop card bottom HEADER  -->
+                        <div class="pop-card__header">
+                            <div class="pop-card__actions">
+                                <img class="pop-card__action" src="./images/svg/Shopping.svg" alt="Shopping"
+                                    class="img">
+                                <img class="pop-card__action" src="./images/svg/Search.svg" alt="Search" class="img">
+                                <img class="pop-card__action" src="./images/svg/Heart.svg" alt="Heart" class="img">
+                                <img class="pop-card__action" src="./images/svg/Arrow.svg" alt="Arrow" class="img">
+                            </div>
+
+                            <h3 data-i18n="popular.title" class="pop-card__title">Mouse</h3>
+                        </div>
+
+                        <!-- pop card FOOTER -->
+                        <div class="pop-card__footer">
+                            <!-- PRODUCT INFO (PRICE RAITING) -->
+                            <div class="p-info">
+                                <!-- PRICES  -->
+                                <span class="p-info__new">$ 249.99</span>
+                                <span>/</span>
+                                <span class="p-info__old">$ 299.99</span>
+                                <!-- RAITING  -->
+                                <div class="p-info__raiting">
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star-unactive"></i>
+                                </div>
+                            </div>
+                            <div class="pop-card__colors">
+                                <button class="pop-card__btn pop-card__btn-active"></button>
+                                <button class="pop-card__btn"></button>
+                                <button class="pop-card__btn"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- POPULAR CARD  -->
+                <div class="popular__card pop-card">
+                    <!-- POPULAR CARD TOP  -->
+                    <div class="pop-card__top">
+                        <p data-i18n="popular.suptitle" class="pop-card__suptitle">Get up to 10% off Today Only!</p>
+                        <div class="pop-card__img-box">
+                            <img src="./images/png/radio.png" alt="mouse" class="pop-card__img">
+                        </div>
+                    </div>
+                    <!-- POPULAR CARD BOTTOM  -->
+                    <div class="pop-card__bottom">
+                        <!-- pop card bottom HEADER  -->
+                        <div class="pop-card__header">
+                            <div class="pop-card__actions">
+                                <img class="pop-card__action" src="./images/svg/Shopping.svg" alt="Shopping"
+                                    class="img">
+                                <img class="pop-card__action" src="./images/svg/Search.svg" alt="Search" class="img">
+                                <img class="pop-card__action" src="./images/svg/Heart.svg" alt="Heart" class="img">
+                                <img class="pop-card__action" src="./images/svg/Arrow.svg" alt="Arrow" class="img">
+                            </div>
+
+                            <h3 data-i18n="popular.title_2" class="pop-card__title">Radio</h3>
+                        </div>
+
+                        <!-- pop card FOOTER -->
+                        <div class="pop-card__footer">
+                            <!-- PRODUCT INFO (PRICE RAITING) -->
+                            <div class="p-info">
+                                <!-- PRICES  -->
+                                <span class="p-info__new">$ 249.99</span>
+                                <span>/</span>
+                                <span class="p-info__old">$ 299.99</span>
+                                <!-- RAITING  -->
+                                <div class="p-info__raiting">
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star-unactive"></i>
+                                </div>
+                            </div>
+                            <div class="pop-card__colors">
+                                <button class="pop-card__btn pop-card__btn-active"></button>
+                                <button class="pop-card__btn"></button>
+                                <button class="pop-card__btn"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- POPULAR CARD  -->
+                <div class="popular__card pop-card">
+                    <!-- POPULAR CARD TOP  -->
+                    <div class="pop-card__top">
+                        <p data-i18n="popular.suptitle" class="pop-card__suptitle">Get up to 10% off Today Only!</p>
+                        <div class="pop-card__img-box">
+                            <img src="./images/png/iphone-speaker.png" alt="iphone_speaker" class="pop-card__img">
+                        </div>
+                    </div>
+                    <!-- POPULAR CARD BOTTOM  -->
+                    <div class="pop-card__bottom">
+                        <!-- pop card bottom HEADER  -->
+                        <div class="pop-card__header">
+                            <div class="pop-card__actions">
+                                <img class="pop-card__action" src="./images/svg/Shopping.svg" alt="Shopping"
+                                    class="img">
+                                <img class="pop-card__action" src="./images/svg/Search.svg" alt="Search" class="img">
+                                <img class="pop-card__action" src="./images/svg/Heart.svg" alt="Heart" class="img">
+                                <img class="pop-card__action" src="./images/svg/Arrow.svg" alt="Arrow" class="img">
+                            </div>
+
+                            <h3 data-i18n="popular.title_3" class="pop-card__title">Speaker</h3>
+                        </div>
+
+                        <!-- pop card FOOTER -->
+                        <div class="pop-card__footer">
+                            <!-- PRODUCT INFO (PRICE RAITING) -->
+                            <div class="p-info">
+                                <!-- PRICES  -->
+                                <span class="p-info__new">$ 249.99</span>
+                                <span>/</span>
+                                <span class="p-info__old">$ 299.99</span>
+                                <!-- RAITING  -->
+                                <div class="p-info__raiting">
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star-unactive"></i>
+                                </div>
+                            </div>
+                            <div class="pop-card__colors">
+                                <button class="pop-card__btn pop-card__btn-active"></button>
+                                <button class="pop-card__btn"></button>
+                                <button class="pop-card__btn"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- POPULAR CARD  -->
+                <div class="popular__card pop-card">
+                    <!-- POPULAR CARD TOP  -->
+                    <div class="pop-card__top">
+                        <p data-i18n="popular.suptitle" class="pop-card__suptitle">Get up to 10% off Today Only!</p>
+                        <div class="pop-card__img-box">
+                            <img src="./images/png/hero-kolonka.png" alt="iphone speaker" class="pop-card__img">
+                        </div>
+                    </div>
+                    <!-- POPULAR CARD BOTTOM  -->
+                    <div class="pop-card__bottom">
+                        <!-- pop card bottom HEADER  -->
+                        <div class="pop-card__header">
+                            <div class="pop-card__actions">
+                                <img class="pop-card__action" src="./images/svg/Shopping.svg" alt="Shopping"
+                                    class="img">
+                                <img class="pop-card__action" src="./images/svg/Search.svg" alt="Search" class="img">
+                                <img class="pop-card__action" src="./images/svg/Heart.svg" alt="Heart" class="img">
+                                <img class="pop-card__action" src="./images/svg/Arrow.svg" alt="Arrow" class="img">
+                            </div>
+
+                            <h3 data-i18n="popular.title_4" class="pop-card__title">Column</h3>
+                        </div>
+
+                        <!-- pop card FOOTER -->
+                        <div class="pop-card__footer">
+                            <!-- PRODUCT INFO (PRICE RAITING) -->
+                            <div class="p-info">
+                                <!-- PRICES  -->
+                                <span class="p-info__new">$ 249.99</span>
+                                <span>/</span>
+                                <span class="p-info__old">$ 299.99</span>
+                                <!-- RAITING  -->
+                                <div class="p-info__raiting">
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star-unactive"></i>
+                                </div>
+                            </div>
+                            <div class="pop-card__colors">
+                                <button class="pop-card__btn pop-card__btn-active"></button>
+                                <button class="pop-card__btn"></button>
+                                <button class="pop-card__btn"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- POPULAR CARD  -->
+                <div class="popular__card pop-card">
+                    <!-- POPULAR CARD TOP  -->
+                    <div class="pop-card__top">
+                        <p data-i18n="popular.suptitle" class="pop-card__suptitle">Get up to 10% off Today Only!</p>
+                        <div class="pop-card__img-box">
+                            <img src="./images/png/headphone.png" alt="headphone" class="pop-card__img">
+                        </div>
+                    </div>
+                    <!-- POPULAR CARD BOTTOM  -->
+                    <div class="pop-card__bottom">
+                        <!-- pop card bottom HEADER  -->
+                        <div class="pop-card__header">
+                            <div class="pop-card__actions">
+                                <img class="pop-card__action" src="./images/svg/Shopping.svg" alt="Shopping"
+                                    class="img">
+                                <img class="pop-card__action" src="./images/svg/Search.svg" alt="Search" class="img">
+                                <img class="pop-card__action" src="./images/svg/Heart.svg" alt="Heart" class="img">
+                                <img class="pop-card__action" src="./images/svg/Arrow.svg" alt="Arrow" class="img">
+                            </div>
+
+                            <h3 data-i18n="popular.title_5" class="pop-card__title">headphone</h3>
+                        </div>
+
+                        <!-- pop card FOOTER -->
+                        <div class="pop-card__footer">
+                            <!-- PRODUCT INFO (PRICE RAITING) -->
+                            <div class="p-info">
+                                <!-- PRICES  -->
+                                <span class="p-info__new">$ 249.99</span>
+                                <span>/</span>
+                                <span class="p-info__old">$ 299.99</span>
+                                <!-- RAITING  -->
+                                <div class="p-info__raiting">
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star-unactive"></i>
+                                </div>
+                            </div>
+                            <div class="pop-card__colors">
+                                <button class="pop-card__btn pop-card__btn-active"></button>
+                                <button class="pop-card__btn"></button>
+                                <button class="pop-card__btn"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- POPULAR CARD  -->
+                <div class="popular__card pop-card">
+                    <!-- POPULAR CARD TOP  -->
+                    <div class="pop-card__top">
+                        <p data-i18n="popular.suptitle" class="pop-card__suptitle">Get up to 10% off Today Only!</p>
+                        <div class="pop-card__img-box">
+                            <img src="./images/png/mackbook.png" alt="mackbook" class="pop-card__img">
+                        </div>
+                    </div>
+                    <!-- POPULAR CARD BOTTOM  -->
+                    <div class="pop-card__bottom">
+                        <!-- pop card bottom HEADER  -->
+                        <div class="pop-card__header">
+                            <div class="pop-card__actions">
+                                <img class="pop-card__action" src="./images/svg/Shopping.svg" alt="Shopping">
+
+                                <img class="pop-card__action" src="./images/svg/Search.svg" alt="Search" class="img">
+                                <img class="pop-card__action" src="./images/svg/Heart.svg" alt="Heart" class="img">
+                                <img class="pop-card__action" src="./images/svg/Arrow.svg" alt="Arrow" class="img">
+                            </div>
+
+                            <h3 data-i18n="popular.title_6" class="pop-card__title">Mackbook</h3>
+                        </div>
+
+                        <!-- pop card FOOTER -->
+                        <div class="pop-card__footer">
+                            <!-- PRODUCT INFO (PRICE RAITING) -->
+                            <div class="p-info">
+                                <!-- PRICES  -->
+                                <span class="p-info__new">$ 249.99</span>
+                                <span>/</span>
+                                <span class="p-info__old">$ 299.99</span>
+                                <!-- RAITING  -->
+                                <div class="p-info__raiting">
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star"></i>
+                                    <i class="fa-solid fa-star p-info__star-unactive"></i>
+                                </div>
+                            </div>
+                            <div class="pop-card__colors">
+                                <button class="pop-card__btn pop-card__btn-active"></button>
+                                <button class="pop-card__btn"></button>
+                                <button class="pop-card__btn"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- store  -->
+    <section class="store">
+        <div class="container">
+
+            <span data-i18n="store.shop" class="store__label">NEW SHOP</span>
+            <h2 data-i18n="store.facts" class="store__title">An enormous storehouse of facts</h2>
+            <p data-i18n="store.subtitle" class="store__subtitle">
+                The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested.
+            </p>
+
+            <div class="store-grid">
+
+                <div class="store-card store-card--xl">
+                    <img src="images/png/ipad_pro.png" alt="ipad">
+                </div>
+
+                <div class="store-card store-card--md">
+                    <img src="images/png/iphone__speaker.png" alt="iphone speaker">
+                </div>
+
+                <div class="store-card store-card--md">
+                    <img src="images/png/black_headphones.png" alt="headphone">
+                </div>
+
+                <div class="store-card store-card--sm">
+                    <img src="./images/png/iphone_17.png" alt="iphone 17">
+                </div>
+
+                <div class="store-card store-card--sm">
+                    <img src="images/png/iphone12pro.png" alt="iphone 12 pro">
+                </div>
+
+                <div class="store-card store-card--md">
+                    <img src="images/png/Mackbook__pro.png" alt="mackbook pro">
+                </div>
+
+                <div class="store-card store-card--sm">
+                    <img src="images/png/keyboard.png" alt="keyboard">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT  -->
+    <section id="contact" class="contact">
+        <div class="container contact__container">
+            <div class="contact__script">
+                <p data-i18n="contact.title" class="title contact__title">User Contact</p>
+                <h3 data-i18n="contact.heading" class="contact__heading"> Contact Us for those interested</h3>
+                <p data-i18n="contact.text" class="text contact__text">The standart chunk of Lorem Ipsum used since the <br>
+                    is reproduced below for
+                    those interested.</p>
+            </div>
+            <form action="https://html-academy.ru" class="contact__email">
+                <label class="contact__label">
+                    <input class="contact__email-input" type="email" name="email" placeholder="Enter your email address"
+                        required>
+                    <button data-i18n="contact.subscribe" class="contact__email-btn" type="submit">Subscribe</button>
+                </label>
+            </form>
+        </div>
+    </section>
+    <!-- FOOTER  -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__site">
+                <a href="index.html" class="footer__logo-link">
+                    <img src="./images/svg/linked__tech.svg" alt="" class="footer__logo">
+                </a>
+                <p data-i18n="footer.text" class="footer__site-text">
+                    STORE - worldwide fashion store since 1978. We sell over 1000+ branded
+                    products on our web-site.
+                </p>
+            </div>
+            <ul class="footer__info footer-list">
+                <li data-i18n="footer.info" class="footer__heading">INFORMATION</li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.collection" class="footer__item-link">New Collection</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.store" class="footer__item-link">About Store</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.contact" class="footer__item-link">Contact Us </a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.news" class="footer__item-link">Latest News</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.sitemap" class="footer__item-link">Our Sitemap</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.orders" class="footer__item-link">Orders History</a>
+                </li>
+            </ul>
+            <ul class="footer__menu footer__list">
+                <li data-i18n="footer.menu" class="footer__heading">FOOTER MENU</li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.link" class="footer__item-link">Instagram profile</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.collection" class="footer__item-link">New Collection</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.contact" class="footer__item-link">Contact Us</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.news" class="footer__item-link">Latest News</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.terms" class="footer__item-link">Terms & Conditions</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.theme" class="footer__item-link">Purchase Theme</a>
+                </li>
+            </ul>
+            <ul class="footer__links footer__list">
+                <li data-i18n="footer.links" class="footer__heading">USEFUL LINKS</li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.profile" class="footer__item-link">Instagram profile</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.collection" class="footer__item-link">New Collection</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.contact" class="footer__item-link">Contact Us</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.news" class="footer__item-link">Latest News</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.terms" class="footer__item-link">Terms & Conditions</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#!" data-i18n="footer.theme" class="footer__item-link">Purchase Theme</a>
+                </li>
+            </ul>
+            <div class="footer__about footer-about">
+                <h4 data-i18n="footer.store" class="footer__heading footer-about__heading">ABOUT THE STORE</h4>
+                <p data-i18n="footer.fashion" class="footer-about__text">STORE - worldwide fashion store since 1978. We
+                    sell over 1000+ branded
+                    products on our web-site.</p>
+                <a href="#!" class="footer-about__cite">www.company.com</a>
+                <div class="footer__socials fsocials">
+                    <a href="#!" class="fsocials__link">
+                        <i class="fa-brands fa-facebook-f fsocials__icon"></i>
+                    </a>
+                    <a href="#!" class="fsocials__link">
+                        <i class="fa-brands fa-instagram fsocials__icon"></i>
+                    </a>
+                    <a href="#!" class="fsocials__link">
+                        <i class="fa-brands fa-twitter fsocials__icon"></i>
+                    </a>
+                    <a href="#!" class="fsocials__link">
+                        <i class="fa-brands fa-linkedin-in fsocials__icon"></i>
+                    </a>
+                    <a href="#!" class="fsocials__link">
+                        <i class="fa-brands fa-youtube fsocials__icon"></i>
+                    </a>
+                </div>
+                <div class="footer__lang">
+                    <i class="fa-solid fa-globe footer__lang-icon"></i>
+                    <select name="lang" id="lang" class="footer-about__select">
+                        <option class="lang-option" value="eng">English</option>
+                        <option class="lang-option" value="uz">O'zbek</option>
+                        <option class="lang-option" value="ru">Russian</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="./js/lang.js"></script>
+</body>
+
+</html>

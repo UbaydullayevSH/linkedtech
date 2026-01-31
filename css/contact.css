@@ -1,0 +1,118 @@
+/* CONTACT  */
+ .contact { 
+    margin-top: 130px;
+    background: #F4F9FC;
+}
+
+.contact__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 0;
+}
+.contact__script {
+    
+    text-align: start;
+}
+
+
+.title {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 23px;
+    letter-spacing: 0.145em;
+    text-transform: uppercase;
+    text-align: start;
+    margin: 0 auto;
+    color: #C72535;
+    opacity: 0.6;
+}
+
+.contact__text {
+    margin-top: 8px;
+}
+
+.text {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    /* margin: 0 auto; */
+    color: #030D15;
+    opacity: 0.6;
+}
+
+.contact__label {
+    display: flex;
+    align-items: center;
+}
+
+.contact__email-input {
+    width: 335px;
+    height: 50px;
+    margin: 0;
+    padding: 14px 26px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    /* border: none; */
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #030D15;
+    opacity: 0.4;
+}
+.contact__email-btn {
+    width: 122px;
+    height: 50px;
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 23px;
+    text-align: center;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: #FFFFFF;
+    background: #247CC0;
+    margin: 0;
+    padding: 0;
+}
+
+/* MEDIA  */
+@media (max-width: 1250px) {
+    .contact__container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        padding: 60px 20px;
+    }
+
+    .contact__script {
+        width: 100%;
+        text-align: start;
+    }
+
+    .contact__title {
+        text-align: start;
+    }
+
+    .contact__label {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .contact__email-input {
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+    }
+
+    .contact__email-btn {
+        width: 100%;
+    }
+}

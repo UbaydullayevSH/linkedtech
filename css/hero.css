@@ -1,0 +1,149 @@
+.hero__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+}
+
+.hero__left {
+    width: 50%;
+}
+
+.hero__suptitle {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0.145em;
+    text-transform: uppercase;
+    color: #C72535;
+    opacity: 0.6;
+}
+
+.hero__title {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 61px;
+    line-height: 120%;
+    color: #030D15;
+}
+
+.hero__span {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 61px;
+    line-height: 120%;
+    color: #247CC0;
+    background: rgba(36, 124, 192, 0.1);
+    display: inline-block;
+
+}
+
+.hero__subtitle {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 135%;
+    color: #030D15;
+    opacity: 0.6;
+    margin: 29px 0 36px;
+}
+
+.hero__info {
+
+    display: flex;
+    align-items: center;
+}
+
+.hero__btn {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 26px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    padding: 16px 35px;
+    background: #247CC0;
+}
+
+.hero__new-price {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 135%;
+    text-align: center;
+    color: #030D15;
+    margin: 0 18px 0 31px;
+}
+
+.hero__old-price {
+    font-family: 'Hind Siliguri';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 169%;
+    text-align: center;
+    text-decoration-line: line-through;
+    color: #030D15;
+    opacity: 0.5;
+}
+
+.hero__right {
+    width: 30%;
+}
+
+.hero__img{
+width: 100%;
+}
+
+/* MEDIA  */
+@media (max-width: 1250px) {
+  .hero__wrapper {
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .hero__left,
+  .hero__right {
+    width: 100%;
+  }
+
+  .hero__title,
+  .hero__span {
+    font-size: 34px;
+    line-height: 120%;
+  }
+
+  .hero__subtitle {
+    font-size: 16px;
+    margin: 20px 0;
+  }
+
+  .hero__info {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero__btn {
+    width: 100%;
+    padding: 14px 0;
+  }
+
+  .hero__new-price,
+  .hero__old-price {
+    margin: 0;
+  }
+
+  .hero__img {
+    max-width: 60%;
+    height: auto;
+  }
+}

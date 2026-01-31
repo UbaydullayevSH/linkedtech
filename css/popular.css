@@ -1,0 +1,249 @@
+/* ===== POPULAR SECTION ===== */
+
+.popular {
+  margin-top: 147px;
+  padding-bottom: 130px;
+}
+
+.popular__menu {
+  width: 490px;
+  margin: 22px auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popular__list {
+  font-family: 'Hind Siliguri';
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 23px;
+  text-transform: uppercase;
+  color: #030D15;
+  opacity: 0.6;
+}
+
+.popular__list-active {
+  color: #C72535;
+  opacity: 1;
+}
+
+.popular__wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 50px 0;
+  row-gap: 30px;
+}
+
+/* ===== CARD ===== */
+
+.pop-card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  max-width: 360px;
+  transition: 0.3s;
+  width: 60%;
+}
+
+.pop-card:hover {
+  cursor: pointer;
+  border-color: transparent;
+  box-shadow: 0px 100px 80px rgba(191,191,191,0.07),
+              0px 41px 33px rgba(191,191,191,0.05),
+              0px 22px 18px rgba(191,191,191,0.04);
+}
+
+/* ===== TOP ===== */
+
+.pop-card__top {
+  padding: 35px 33px;
+}
+
+.pop-card__suptitle {
+  font-family: 'Hind Siliguri';
+  font-size: 16px;
+  line-height: 169%;
+  color: #030D15;
+}
+
+.pop-card__img-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .pop-card .pop-card__img {
+  width: 90%;
+  max-width: 100%;
+  height: auto;
+} */
+
+
+/* ===== BOTTOM ===== */
+
+.pop-card__bottom {
+  padding: 27px 0;
+  overflow: hidden;
+}
+
+.pop-card:hover .pop-card__bottom {
+  background: #FAFAFA;
+}
+
+/* ===== HEADER (TITLE / ACTIONS) ===== */
+
+.pop-card__header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 35px;
+  margin-bottom: 20px;
+}
+
+/* TITLE */
+
+.pop-card__title {
+  font-family: 'Hind Siliguri';
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 40px;
+  color: #030D15;
+  text-align: center;
+
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* ACTIONS */
+
+.pop-card__actions {
+  position: absolute;
+  display: flex;
+  gap: 45px;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: scale(0.9);
+  pointer-events: none;
+
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.pop-card__action {
+  cursor: pointer;
+}
+
+/* ===== INTERACTION LOGIC ===== */
+
+.pop-card:hover .pop-card__title,
+.pop-card:active .pop-card__title,
+.pop-card:focus-within .pop-card__title {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+.pop-card:hover .pop-card__actions,
+.pop-card:active .pop-card__actions,
+.pop-card:focus-within .pop-card__actions {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
+
+/* ===== FOOTER ===== */
+
+.pop-card__footer {
+  padding: 0 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pop-card__colors {
+  transform: scale(0);
+  transition: 0.3s;
+}
+
+.pop-card:hover .pop-card__colors {
+  transform: scale(1);
+}
+
+.pop-card__btn {
+  width: 20px;
+  height: 20px;
+  background: #000;
+  border-radius: 50%;
+  border: 3px solid #F4F9FC;
+  margin-left: 20px;
+}
+
+.pop-card__btn-active {
+  box-shadow: 0 0 0 1px #030D15;
+}
+
+/* ===== ADAPTIVE ===== */
+
+@media (max-width: 1024px) {
+  .popular__wrapper {
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .popular__menu {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .popular__wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pop-card {
+    width: 90%;
+    max-width: 100%;
+  }
+
+  .pop-card__title {
+    font-size: 20px;
+  }
+
+  .pop-card__footer {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .pop-card__colors {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pop-card__suptitle {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .pop-card__btn {
+    width: 16px;
+    height: 16px;
+    margin-left: 12px;
+  }
+
+  .popular__menu {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .popular__list {
+    font-size: 12px;
+  }
+}

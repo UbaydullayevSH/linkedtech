@@ -1,0 +1,122 @@
+.store__label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #C72535;
+  text-transform: uppercase;
+}
+
+.store {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.store__title {
+  font-size: 42px;
+  margin: 16px 0;
+}
+
+.store__subtitle {
+  max-width: 520px;
+  margin: 0 auto 60px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* GRID */
+
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  grid-auto-rows: auto;
+}
+
+/* BASE CARD */
+
+.store-card {
+  background: #fff;
+  border: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  width: 100%;
+  /* чтобы занимали всю ширину колонки */
+  height: auto;
+  /* подстраиваются под контент */
+  box-sizing: border-box;
+}
+
+.store-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* SIZES */
+
+/* 🔥 САМАЯ БОЛЬШАЯ */
+.store-card--xl {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+}
+
+/* 🟨 СРЕДНИЕ */
+.store-card--md:nth-of-type(2) {
+  grid-column: 2 / 3;
+  grid-row: 1 / 3;
+}
+
+.store-card--md:nth-of-type(3) {
+  grid-column: 3 / 4;
+  grid-row: 1 / 2;
+}
+
+.store-card--md:nth-of-type(6) {
+  grid-column: 2 / 3;
+  grid-row: 3 / 4;
+}
+
+/* 🟩 МАЛЕНЬКИЕ */
+.store-card--sm:nth-of-type(4) {
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+}
+
+.store-card--sm:nth-of-type(5) {
+  grid-column: 1 / 2;
+  grid-row: 3 / 4;
+}
+
+.store-card--sm:nth-of-type(7) {
+  grid-column: 3 / 4;
+  grid-row: 3 / 4;
+}
+
+/* PREMIUM HOVER */
+
+.store-card {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.store-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .08);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .store-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Мобильные */
+@media (max-width: 600px) {
+  .store-grid {
+    display: flex;
+    flex-direction: column;
+    /* все карточки в колонку */
+    gap: 16px;
+  }
+}
